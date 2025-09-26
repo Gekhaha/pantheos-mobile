@@ -1,0 +1,156 @@
+[gd_scene load_steps=7 format=3 uid="uid://bevj32v3me0h5"]
+
+[ext_resource type="Script" uid="uid://dl5c5p1s01s23" path="res://GeneralNodes/MobileControls/mobile_controls.gd" id="1_0b3g6"]
+[ext_resource type="Texture2D" uid="uid://c0c4sh3ixr0rj" path="res://buttons/attack_button.png" id="4_t1cea"]
+[ext_resource type="Texture2D" uid="uid://d0brt3r3gy2un" path="res://buttons/dash_button.png" id="5_e2f4r"]
+[ext_resource type="Texture2D" uid="uid://pk8bgvgnq8yh" path="res://buttons/interact_button.png" id="6_87d1j"]
+[ext_resource type="Texture2D" uid="uid://dlapg28trwq3p" path="res://buttons/ability_button.png" id="7_j16a5"]
+[ext_resource type="Texture2D" uid="uid://bgqsajhj7oaj8" path="res://buttons/menu_button.png" id="8_jgi70"]
+
+[node name="MobileControls" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_0b3g6")
+
+[node name="MovementButtons" type="Control" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -471.0
+offset_top = -140.0
+offset_right = -311.0
+offset_bottom = -12.0
+grow_horizontal = 0
+grow_vertical = 0
+mouse_filter = 2
+
+[node name="ButtonUp" type="Button" parent="MovementButtons"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 66.0
+offset_top = 50.0
+offset_right = 424.0
+offset_bottom = 399.0
+rotation = -1.5708
+scale = Vector2(0.12, 0.12)
+icon = ExtResource("5_e2f4r")
+flat = true
+
+[node name="ButtonRight" type="Button" parent="MovementButtons"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 108.0
+offset_top = 50.0
+offset_right = 466.0
+offset_bottom = 399.0
+scale = Vector2(0.12, 0.12)
+icon = ExtResource("5_e2f4r")
+flat = true
+
+[node name="ButtonLeft" type="Button" parent="MovementButtons"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 66.0
+offset_top = 92.0
+offset_right = 424.0
+offset_bottom = 441.0
+rotation = 3.14159
+scale = Vector2(0.12, 0.12)
+icon = ExtResource("5_e2f4r")
+flat = true
+
+[node name="ButtonDown" type="Button" parent="MovementButtons"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 108.0
+offset_top = 92.0
+offset_right = 466.0
+offset_bottom = 441.0
+rotation = 1.5708
+scale = Vector2(0.12, 0.12)
+icon = ExtResource("5_e2f4r")
+flat = true
+
+[node name="Buttons" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -220.0
+offset_top = -170.0
+offset_right = -12.0
+offset_bottom = -12.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+
+[node name="AttackBtn" type="Button" parent="Buttons"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 120.0
+offset_top = 80.0
+offset_right = 200.0
+offset_bottom = 160.0
+scale = Vector2(0.24231, 0.24231)
+icon = ExtResource("4_t1cea")
+flat = true
+
+[node name="DashBtn" type="Button" parent="Buttons"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 67.0
+offset_top = 105.0
+offset_right = 425.0
+offset_bottom = 454.0
+scale = Vector2(0.12, 0.12)
+icon = ExtResource("5_e2f4r")
+flat = true
+
+[node name="InteractBtn" type="Button" parent="Buttons"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 75.0
+offset_top = 40.0
+offset_right = 432.0
+offset_bottom = 389.0
+scale = Vector2(0.12, 0.12)
+icon = ExtResource("6_87d1j")
+flat = true
+
+[node name="AbilityBtn" type="Button" parent="Buttons"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 140.0
+offset_top = 20.0
+offset_right = 496.0
+offset_bottom = 370.0
+scale = Vector2(0.12, 0.12)
+icon = ExtResource("7_j16a5")
+flat = true
+
+[node name="PauseBtn" type="Button" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -53.0
+offset_top = 5.0
+offset_right = 348.0
+offset_bottom = 355.0
+grow_horizontal = 0
+scale = Vector2(0.12, 0.12)
+text = "Pause"
+icon = ExtResource("8_jgi70")
+flat = true
